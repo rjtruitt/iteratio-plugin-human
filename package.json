@@ -1,0 +1,51 @@
+{
+  "name": "iteratio-plugin-human",
+  "version": "1.0.0",
+  "description": "Human-in-the-loop plugin for Iteratio with multiple communication channels",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run --reporter=verbose",
+    "lint": "eslint src/**/*.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "iteratio",
+    "iteratio-plugin",
+    "human-in-loop",
+    "notifications",
+    "communication",
+    "email",
+    "sms",
+    "slack",
+    "discord",
+    "telegram",
+    "whatsapp"
+  ],
+  "author": "Rob Truitt",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rjtruitt/iteratio-plugin-human.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rjtruitt/iteratio-plugin-human/issues"
+  },
+  "peerDependencies": {
+    "zod": "^3.0.0"
+  },
+  "dependencies": {
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
